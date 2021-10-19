@@ -1,3 +1,13 @@
+## Usage ##
+
+//avatar component picture
+
+In avatar component you can:
+
+* Select items in slots
+* Compile avatar with selected items by pressing button "Compile"
+* Clear avatar from selected items by pressing button "Clean"
+
 ## API ## 
 
 These methods allow you to change parts of the avatar at runtime.
