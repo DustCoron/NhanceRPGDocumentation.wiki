@@ -12,7 +12,8 @@ If you just need an assembled model. It is enough to select a new thing in the a
 //picture with compiled avatar
 
 ## NHItem ## 
-To implement different types of items that can be put on an avatar, we have different classes. They all inherit from the NHItem class.
+To implement different types of items that can be put on an avatar, we have different classes. They all inherit from the NHItem class. 
+If you need to add a thing that is not of a type in the system. You can inherit from this class. And add it wherever required.
 
 ## NHSkin ##
 This class is intended for customizing character "skin" prefabs.  It's usually customizable through material.
