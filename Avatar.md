@@ -57,5 +57,4 @@ public class SomeCustomBehaviour : MonoBehaviour
 }
 ```
 
-You can also check demo script in /Assets/StylizedHuman/Scripts/NHAvatarDemo.cs
-Note, that to select a thing you are interested in the inspector, you need it to be present on the scene.
+You can also check demo script in /Assets/StylizedHuman/Scripts/NHAvatarDemo.cs. Note, that to select a thing you are interested in the inspector, you need it to be present on the scene.
