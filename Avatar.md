@@ -21,7 +21,7 @@ Cleans the avatar from the selected items to a naked state.
 
 *  public NHAvatar Clean()
 
-Example
+## Example ##
 
 ```
 public class SomeCustomBehaviour : MonoBehaviour
