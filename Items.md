@@ -1,3 +1,7 @@
+# Items overview # 
+
+# NH Item Script # 
+
 # Setup #
 In order to add your own things to the avatar, you need to make a prefab that will contain your thing. The models in the prefab must be bound to the bones of our character for the animations to work.
 
@@ -14,17 +18,6 @@ If you just need an assembled model. It is enough to select a new thing in the a
 ## NHItem ## 
 To implement different types of items that can be put on an avatar, we have different classes. They all inherit from the NHItem class. 
 If you need to add a thing that is not of a type in the system. You can inherit from this class. And add it wherever required.
-
-## NHSkin ##
-This class is intended for customizing character "skin" prefabs.  It's usually customizable through material.
-
-## NHHeadSkin ##
-This class is intended for customizing character "Head skin" prefabs. It's usually customizable through material.
-
-## NHEyes ##
-This class is intended for customizing character "eyes" prefabs. It's usually customizable through material.
-
-## Another items ## 
 
 There are other items in our system as well. Presented by default. Such as:
 * NHBelt
