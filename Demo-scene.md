@@ -12,5 +12,5 @@ In the demo scene, you can change the avatar as you see fit. And also, when you 
 
 # Demo scene #
 
-# NH Avatar demo #
+# NH Avatar demo script #
 
