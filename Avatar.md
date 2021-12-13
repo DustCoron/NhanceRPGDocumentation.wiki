@@ -1,3 +1,9 @@
+# Avatar overview #
+
+# NH Avatar Script #
+
+# Setup avatar from scratch #
+
 ## Usage ##
 
 //avatar component picture
